@@ -113,7 +113,7 @@ public class JackpotManager {
             // MỐC CHUYÊN GIA: Màu cam quý tộc, viền sao lấp lánh, sound Thử thách hoàn thành
             border = "§6§l★ 🌟 ★ 🌟 ★ 🌟 ★ KHÔNG TƯỞNG ★ 🌟 ★ 🌟 ★ 🌟 ★";
             announceMessage = "§6§l[ĐẲNG CẤP] Chuyên gia sát cá " + titleTag + "§f§l" + player.getScoreboardName() + " §6vừa câu trúng rương vàng Jackpot trị giá §e§l" + displayMoney + "§6!";
-            serverSound = SoundEvents.UI_TOAST_CHALLENGE_COMPLETE;
+            serverSound = SoundEvents.UI_TOAST_CHALLENGE_COMPLETE.value();
         }
         else if (fishingLevel >= 500) {
             // MỐC TINH ANH: Màu vàng, sound Cấp độ tăng lên thanh thoát
